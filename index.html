@@ -43,7 +43,7 @@
 
 <main id="main">
 
-<section class="hero">
+<section class="hero" id="top-3d">
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="kicker">Reo scheduling &middot; Marking plans &middot; 3D</p>
@@ -55,8 +55,10 @@
       </p>
     </div>
     <figure class="hero-fig">
-      <img src="/img/3d-pit.webp" alt="3D reinforcement model of a drainage pit with skewed pipe blockouts" width="909" height="932" fetchpriority="high">
-      <figcaption><span>FIG. 1</span> Drainage pit, three skewed pipe blockouts. Every bar modelled in its scheduled shape.</figcaption>
+      <model-viewer src="/img/pit.glb" poster="/img/3d-pit.webp" alt="Interactive 3D reinforcement model of a drainage pit with skewed pipe blockouts" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="12deg" interaction-prompt="none" touch-action="pan-y" camera-orbit="35deg 72deg 8.6m" field-of-view="30deg" min-camera-orbit="auto auto 2m" max-camera-orbit="auto auto 14m" shadow-intensity="0.6" exposure="0.7" tone-mapping="neutral" environment-image="neutral" disable-tap>
+        <span class="mv-hint" slot="progress-bar"></span>
+      </model-viewer>
+      <figcaption><span>FIG. 1</span> Live 3D: drainage pit with three skewed pipe blockouts, every bar in its scheduled shape. <em>Drag to rotate, pinch or scroll to zoom.</em></figcaption>
     </figure>
   </div>
   <div class="wrap">
@@ -109,6 +111,7 @@
     <div class="three-d">
       <div class="three-d-text">
         <h3>3D, with every hook where it really goes</h3>
+        <p class="small"><a href="#top-3d">Spin the live pit model at the top of the page</a>.</p>
         <p>Our models aren't straight lines standing in for bars. Hooks, cogs and bends are modelled as scheduled and laps sit in contact, so congestion and clashes with blockouts show up on screen before steel is cut. You get IFC and GLB files.</p>
       </div>
       <div class="strip3">
@@ -159,7 +162,7 @@
     <header class="sec-head sticky">
       <p class="sheet">Sheet 03</p>
       <h2>How every job is checked</h2>
-      <p class="sec-note">The same steps on every job, big or small. Most site problems start as a note nobody read or a level nobody compared. These steps exist to catch those.</p>
+      <p class="sec-note hide-m">The same steps on every job, big or small. Most site problems start as a note nobody read or a level nobody compared. These steps exist to catch those.</p>
     </header>
     <ol class="checks">
       <li><h3>Every sheet accounted for</h3><p>We list every referenced sheet and typical detail. Anything missing is flagged before we start drafting.</p></li>
@@ -207,7 +210,7 @@
     </div>
     <div class="about-text">
       <p class="big">Spanwell is run by Australian certified civil engineers with more than 8 years on mega projects: bridges, underpasses, culverts, pits, rafts and building footings.</p>
-      <p>We've seen what happens on site when a schedule is copied from a schedule, or a setdown gets missed. So we work from the drawings, ask early, and keep your drawings confidential. They're used for your job and nothing else.</p>
+      <p class="hide-m">We've seen what happens on site when a schedule is copied from a schedule, or a setdown gets missed. So we work from the drawings, ask early, and keep your drawings confidential. They're used for your job and nothing else.</p>
     </div>
   </div></div>
 </section>
@@ -235,6 +238,7 @@
     <div class="tb-cell"><span>ACN</span>704 955 822</div>
     <div class="tb-cell"><span>Based</span>Victoria, working Australia-wide</div>
     <div class="tb-cell"><span>Rev</span>&copy; 2026</div>
+    <p class="tb-mobile">Spanwell Pty Ltd &middot; ACN 704 955 822 &middot; VIC &middot; &copy; 2026</p>
   </div></div>
 </footer>
 
@@ -243,6 +247,7 @@
   <img alt="">
 </dialog>
 
+<script type="module" src="/js/model-viewer.min.js"></script>
 <script src="/site.js" defer></script>
 </body>
 </html>
